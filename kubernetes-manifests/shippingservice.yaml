@@ -1,4 +1,4 @@
-# Copyright 2018 Google LLC
+﻿# Copyright 2018 Google LLC
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -42,7 +42,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: shippingservice
+        image: ghcr.io/aryan2ab/shippingservice:bc60caa5bd05496ce13e440bfeab320a2d459e55
         ports:
         - containerPort: 50051
         env:
